@@ -62,23 +62,28 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "5667fa86cc3c4db2",
+ "build_id": "0099906fa12a5c18",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "b0b7ce9a1f85d66aba4dcbcc1a9bf5f3961403ddce83630e7ebf40f80fc12237",
-  "a/portable-power-station-hours-calc/index.html": "412fa8c6fd167cb39f76ee65021f6d4610d85878778d199136fcdfffa102c480",
+  "a/portable-power-station-hours-calc/index.html": "2079b645a476f3af6dac315201ace22b59d9b9d9a49e501a0f571adcf5e17dfa",
   "about/index.html": "1c95a1a0d49414fe57df94273e0b434f3760ad984650f37876b91b2f05eea703",
   "ad-policy/index.html": "1b3de7af965525274e8def6c0c684d5bf5010f729efc413bf6401401869ba089",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
+  "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
   "assets/t.js": "5130daffccc7f84a91118910efb4c5afa31111276859fe9e5a37981cd0f9a2d0",
+  "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
   "changelog/index.html": "2bc91fa7a52340a6ddc97989d96add1370c036f3bdded6976af9e3a359ee1d81",
-  "index.html": "6daf180dfc49014062e0cda3b54be94ba75721e10a58bb45364f08d083ea8b30",
+  "index.html": "1da4cb30c6a014e2bf8aa56aec3c33e15863f3dbe546f400704fc11f72ef87bd",
   "privacy/index.html": "d384aebfb28be024ed1e25830c214ad61dd2f51c12a18c37e49d78a34d6d1324",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
-  "sitemap.xml": "2a338fb1c0de2407202b8ce1f91f9b3ecfa23383fb2c7ec2159139911f8bdf7b"
+  "sitemap.xml": "1577e891aae9e5d897608b6a3ff4de34c834d95b1979b9b3299fa33368fc0f79",
+  "tools/runtime-calculator/index.html": "f26560ca33124a2c557eb5957380ac49dd40330300a157c4b5a3b764eb292b30"
  },
  "schema": "affiliate-desk-build/1",
- "site_id": "power"
+ "site_id": "power",
+ "tools": [
+  "tools/runtime-calculator/index.html"
+ ]
 }

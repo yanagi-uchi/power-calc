@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ポータブル電源の使用時間計算機｜ポータブル電源 計算ノート</title><meta name="description" content="ポータブル電源の容量（Wh）と、使う家電の消費電力（W）から、何時間使えるかを計算します。複数の家電の同時使用、必要な容量の逆算、定格出力の確認にも対応。計算はブラウザ内だけで行います。"><link rel="canonical" href="https://yanagi-uchi.github.io/power-calc/tools/runtime-calculator/">
+<meta property="og:title" content="ポータブル電源の使用時間計算機｜ポータブル電源 計算ノート"><meta property="og:description" content="ポータブル電源の容量（Wh）と、使う家電の消費電力（W）から、何時間使えるかを計算します。複数の家電の同時使用、必要な容量の逆算、定格出力の確認にも対応。計算はブラウザ内だけで行います。">
+<meta property="og:type" content="article"><meta property="og:url" content="https://yanagi-uchi.github.io/power-calc/tools/runtime-calculator/"><meta property="og:site_name" content="ポータブル電源 計算ノート">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F1720'/%3E%3Crect x='7' y='9' width='18' height='12' rx='2' fill='%234FC3A1'/%3E%3Crect x='12' y='23' width='8' height='2' fill='%234FC3A1'/%3E%3C/svg%3E"><link rel="stylesheet" href="../../assets/style.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ポータブル電源の使用時間計算機", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "description": "ポータブル電源の容量（Wh）と、使う家電の消費電力（W）から、何時間使えるかを計算します。複数の家電の同時使用、必要な容量の逆算、定格出力の確認にも対応。計算はブラウザ内だけで行います。", "inLanguage": "ja", "url": "https://yanagi-uchi.github.io/power-calc/tools/runtime-calculator/"}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-MH8SGQ3P8M"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var p={};try{var s=new URLSearchParams(location.search).get("src");if(s){p.campaign_source=s;p.campaign_medium="social";p.campaign_name="afd_share"}}catch(e){}gtag("config","G-MH8SGQ3P8M",p)})();</script></head>
+<body><header class="site"><a class="brand" href="../../">ポータブル電源 計算ノート</a><nav><a href="../../about/">運営者情報</a><a href="../../ad-policy/">広告について</a><a href="../../changelog/">更新履歴</a></nav></header>
+<main>
+<h1>ポータブル電源の使用時間計算機</h1><div class="pr" role="note"><b>【PR】</b>当サイトはアフィリエイト広告による収益化を目的に運営しています。ただし現時点で、このページの商品リンクはすべてメーカー公式ページへの通常リンクで、運営者に報酬は発生しません。提携リンクに差し替えるときは、この表示とリンク横の「PR」表示を更新します。</div><div class="method"><b>このツールについて</b>：計算はお使いのブラウザの中だけで行い、入力した値はどこにも送信しません。結果は公式資料の値と式による<b>計算値</b>で、実機での測定値ではありません。</div><p>ポータブル電源の容量と、使いたい家電の消費電力を入れると、使える時間の目安を計算します。家電は複数入れられ、同時に使う場合の合計で計算します。</p>
+<div class="tool" id="calc">
+ <label for="cap">ポータブル電源の容量（Wh）</label>
+ <input id="cap" type="number" min="1" step="1" value="1024" inputmode="numeric">
+ <label for="coef">係数（変換ロスなどを見込む割合）</label>
+ <select id="coef"><option value="0.8" selected>0.8（Jackery・EcoFlow・Anker の公式資料の式）</option><option value="0.85">0.85</option><option value="0.9">0.9</option><option value="0.7">0.7（余裕を多めに見る）</option></select>
+ <label for="rated">ポータブル電源の定格出力（W、分かれば）</label>
+ <input id="rated" type="number" min="0" step="1" placeholder="例: 1500" inputmode="numeric">
+ <label>使う家電（同時に使うもの）</label>
+ <table><thead><tr><th>家電</th><th>消費電力（W）</th><th>台数</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+ <button type="button" id="add">家電を追加</button>
+ <div>公式仕様の値を入れる：<span id="presets"></span></div>
+ <label for="want">何時間使いたいか（必要な容量の逆算）</label>
+ <input id="want" type="number" min="0" step="0.5" value="8" inputmode="decimal">
+ <div class="out" id="out" aria-live="polite"></div>
+</div>
+
+<h2 id="formula">計算式</h2>
+<ul>
+ <li>使用時間（時間）＝ 容量（Wh）× 係数 ÷ 同時に使う家電の消費電力の合計（W）</li>
+ <li>必要な容量（Wh）＝ 消費電力の合計（W）× 使いたい時間 ÷ 係数</li>
+</ul>
+<p>Jackery・EcoFlow・Anker の公式資料は、いずれも容量に 0.8 を掛けてから消費電力で割る式を使っています<a href="#src-jackery-runtime">[出典]</a><a href="#src-ecoflow-runtime">[出典]</a><a href="#src-anker-fridge">[出典]</a>。Anker は、電池の直流を家電用の交流に変えるときに熱などで失われる分を見込んだ値と説明しています<a href="#src-anker-fridge">[出典]</a>。</p>
+
+<h2 id="assumptions">前提</h2>
+<ul>
+ <li>消費電力は、家電メーカーの仕様表の値（定格）を使う前提です。温度調節や強弱で実際の消費電力は変わります。</li>
+ <li>冷蔵庫は動いたり止まったりするため、年間消費電力量（kWh/年）を 8,760 時間で割った平均値を使う方法を Anker が紹介しています<a href="#src-anker-fridge">[出典]</a>。下のボタンの冷蔵庫は、パナソニック NR-E412PV（300kWh/年）から計算した平均 34.2W です<a href="#src-pana-fridge">[出典]</a>。</li>
+ <li>USB 出力の効率は、確認した3社の資料に別の数値がないため、同じ係数で計算します（当サイトの前提）。</li>
+</ul>
+
+<h2 id="limits">計算の限界</h2>
+<ul>
+ <li>結果は理論上の計算値で、実機での測定値ではありません。バッテリーの劣化・気温（特に低温）・家電の起動時の電力で、実際の時間は短くなることがあります。</li>
+ <li>冷蔵庫など、起動するときに消費電力の 3〜5 倍の電力が必要になる家電があると Anker は説明しています<a href="#src-anker-fridge">[出典]</a>。定格出力が足りていても、起動できない場合があります。</li>
+ <li>定格出力より消費電力の合計が大きいと、家電は使えません（時間の計算以前の問題です）。</li>
+</ul>
+<p>考え方と家電別の計算表は、記事「<a href="../../a/portable-power-station-hours-calc/">ポータブル電源は何時間使える？容量（Wh）と消費電力から計算する方法と家電別の目安</a>」にまとめています。</p>
+<h2 id="sources">出典</h2><ol class="sources"><li id="src-jackery-runtime"><a href="https://www.jackery.jp/blogs/power-station/using-time-of-power-station" rel="noopener">Jackery Japan「ポータブル電源で家電を使える時間は？使用時間の計算方法を徹底解説」</a>（確認日 2026-12-03）</li><li id="src-ecoflow-runtime"><a href="https://www.ecoflow.com/jp/blog/portable-power-station-runtime-calculation" rel="noopener">EcoFlow Japan「ポータブル電源の持ち時間の計算方法は？」</a>（確認日 2026-12-03）</li><li id="src-anker-fridge"><a href="https://www.ankerjapan.com/blogs/magazine/power-refrigerator" rel="noopener">Anker Japan マガジン「ポータブル電源で冷蔵庫は何時間使える？」</a>（確認日 2026-12-03）</li><li id="src-anker-fan"><a href="https://www.ankerjapan.com/blogs/magazine/power-electric-fan" rel="noopener">Anker Japan マガジン「ポータブル電源で扇風機は何時間使える？」</a>（確認日 2026-12-03）</li><li id="src-ecoflow-usage"><a href="https://www.ecoflow.com/jp/blog/portable-power-usage-duration" rel="noopener">EcoFlow Japan「ポータブル電源は何時間使える？計算する方法や注意点を解説」</a>（確認日 2026-12-03）</li><li id="src-pana-blanket-s"><a href="https://panasonic.jp/danbo/products/DB-U13T/spec.html" rel="noopener">パナソニック 電気しき毛布 DB-U13T 仕様</a>（確認日 2026-12-03）</li><li id="src-pana-blanket-w"><a href="https://panasonic.jp/danbo/products/DB-UC6W/spec.html" rel="noopener">パナソニック 電気しき毛布 DB-UC6W 仕様</a>（確認日 2026-12-03）</li><li id="src-pana-fan"><a href="https://panasonic.jp/fan/products/F-CP338/spec.html" rel="noopener">パナソニック リビング扇 F-CP338 仕様</a>（確認日 2026-12-03）</li><li id="src-pana-fridge"><a href="https://panasonic.jp/reizo/products/NR-E412PV/spec.html" rel="noopener">パナソニック 冷蔵庫 NR-E412PV 仕様</a>（確認日 2026-12-03）</li></ol><p class="meta">公開 2026-12-03・更新 2026-12-03</p><script src="../../assets/tools/runtime-calculator.js"></script>
+</main>
+<footer class="site"><div>ポータブル電源 計算ノート — ポータブル電源で何が何時間使えるかを、公式仕様の容量と消費電力から計算する</div>
+<div>当サイトはアフィリエイトプログラムによる収益化を目的に運営しています（<a href="../../ad-policy/">広告・PR表記について</a>）。</div>
+<div><a href="../../privacy/">プライバシー・計測について</a> / <a href="../../about/">運営者情報・お問い合わせ</a></div></footer>
+<script src="../../assets/config.js"></script><script src="../../assets/t.js"></script>
+</body></html>
