@@ -1,0 +1,84 @@
+{
+ "articles": {
+  "power-001": {
+   "cited": [
+    "jackery-runtime",
+    "ecoflow-runtime",
+    "anker-fridge",
+    "anker-fan",
+    "pana-blanket-s",
+    "pana-blanket-w",
+    "pana-fan",
+    "pana-fridge",
+    "ecoflow-usage",
+    "anker-fridge",
+    "pana-fridge",
+    "jackery-runtime",
+    "ecoflow-delta3",
+    "anker-fridge",
+    "jackery-runtime",
+    "anker-fridge",
+    "anker-fan",
+    "ecoflow-delta3",
+    "jackery-runtime",
+    "jackery-runtime",
+    "jackery-runtime",
+    "anker-fridge",
+    "ecoflow-delta3",
+    "anker-fridge",
+    "anker-fridge",
+    "jackery-runtime",
+    "ecoflow-delta3"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "jackery",
+     "NONE"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ]
+   ],
+   "path": "a/portable-power-station-hours-calc/index.html",
+   "sources": [
+    "jackery-runtime",
+    "ecoflow-runtime",
+    "ecoflow-usage",
+    "ecoflow-delta3",
+    "anker-fridge",
+    "anker-fan",
+    "pana-blanket-s",
+    "pana-blanket-w",
+    "pana-fan",
+    "pana-fridge"
+   ],
+   "url_path": "a/portable-power-station-hours-calc/"
+  }
+ },
+ "base_url": "https://yanagi-uchi.github.io/power-calc",
+ "build_id": "5667fa86cc3c4db2",
+ "env": "PUBLIC",
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "404.html": "b0b7ce9a1f85d66aba4dcbcc1a9bf5f3961403ddce83630e7ebf40f80fc12237",
+  "a/portable-power-station-hours-calc/index.html": "412fa8c6fd167cb39f76ee65021f6d4610d85878778d199136fcdfffa102c480",
+  "about/index.html": "1c95a1a0d49414fe57df94273e0b434f3760ad984650f37876b91b2f05eea703",
+  "ad-policy/index.html": "1b3de7af965525274e8def6c0c684d5bf5010f729efc413bf6401401869ba089",
+  "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
+  "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
+  "assets/t.js": "5130daffccc7f84a91118910efb4c5afa31111276859fe9e5a37981cd0f9a2d0",
+  "changelog/index.html": "2bc91fa7a52340a6ddc97989d96add1370c036f3bdded6976af9e3a359ee1d81",
+  "index.html": "6daf180dfc49014062e0cda3b54be94ba75721e10a58bb45364f08d083ea8b30",
+  "privacy/index.html": "d384aebfb28be024ed1e25830c214ad61dd2f51c12a18c37e49d78a34d6d1324",
+  "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
+  "sitemap.xml": "2a338fb1c0de2407202b8ce1f91f9b3ecfa23383fb2c7ec2159139911f8bdf7b"
+ },
+ "schema": "affiliate-desk-build/1",
+ "site_id": "power"
+}
