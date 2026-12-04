@@ -34,7 +34,7 @@
    "offers": [
     [
      "jackery",
-     "NONE"
+     "APPROVED"
     ],
     [
      "ecoflow",
@@ -62,14 +62,14 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "53a6438befc5676c",
+ "build_id": "a39876559e0357eb",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "84f5d7ed7bc3405a9d63f415c24b7f3b4be14a0597c7587bd455235fff007be9",
-  "a/portable-power-station-hours-calc/index.html": "0f4309e215e3352658acba4608a4c7300938754132c0f371f92253ee76fae339",
+  "a/portable-power-station-hours-calc/index.html": "f4d2badef2e8b6b9471f2f6ebd2defae03c8f63ac53d409332597324d18d324e",
   "about/index.html": "0bec1f527f2552bc2170f71e92c595a2d75eb1e89687a88408524178c9f69a1b",
-  "ad-policy/index.html": "82242ac54842e10195fe95a80294943e3f7c1de3aff58d4efa523c40459bd210",
+  "ad-policy/index.html": "ff3a2f9fe7aa41aa334efe8f7dd09ba985d8c6cf404cb6cba1f30a67ad5b9243",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
