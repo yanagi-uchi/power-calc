@@ -344,14 +344,14 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "978c521ef8ceb5d7",
+ "build_id": "9b16418e4fc74757",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0c9398b2932911b9acffba44b7a72a355a9f3486066b657271b5bb632b2fadee",
-  "a/portable-power-station-capacity-guide/index.html": "be290a9a66f837386e7c60d7a2288573a484f0a8d63e63a728b7e342fc28c65f",
-  "a/portable-power-station-hours-calc/index.html": "094baf22d0777d41be93c9bff0feff62258a508d6787425894b8b71c64851152",
-  "a/portable-power-station-safety-recall-storage/index.html": "99e91a3b7ab3ddfba584a47556dd43c09af2cf5c2bc8c2b6cc2098bd439ab909",
+  "a/portable-power-station-capacity-guide/index.html": "778e59d27464dd996de7e315ddea442256e2a5e91057f0966f5a7cb3836ee1bc",
+  "a/portable-power-station-hours-calc/index.html": "c730503b3058d875a37b0747473c28ec1adbcdd38a4bf85a66d8087d8a4af053",
+  "a/portable-power-station-safety-recall-storage/index.html": "b65ac56e9262bd3409cb8a2a884739636d5a2bd789dbb23231f6ef2c44776bd8",
   "about/index.html": "5661abfab3a349676a66f2ec344f0a19ca634bcbd0cee78cf39d1994b16a746f",
   "ad-policy/index.html": "a8917ade840246a119c106734f2c3d6ae64f0081c6e3f3b83f1cf1844501acae",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
