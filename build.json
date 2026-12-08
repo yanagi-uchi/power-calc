@@ -43,6 +43,30 @@
     [
      "anker-solix",
      "NONE"
+    ],
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "jackery-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "ecoflow-rakuten",
+     "APPROVED"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "anker-solix-rakuten",
+     "APPROVED"
     ]
    ],
    "path": "a/portable-power-station-hours-calc/index.html",
@@ -176,6 +200,30 @@
     [
      "anker-solix",
      "NONE"
+    ],
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "jackery-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "ecoflow-rakuten",
+     "APPROVED"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "anker-solix-rakuten",
+     "APPROVED"
     ]
    ],
    "path": "a/portable-power-station-safety-recall-storage/index.html",
@@ -327,6 +375,30 @@
     [
      "anker-solix",
      "NONE"
+    ],
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "jackery-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "ecoflow-rakuten",
+     "APPROVED"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "anker-solix-rakuten",
+     "APPROVED"
     ]
    ],
    "path": "a/portable-power-station-capacity-guide/index.html",
@@ -344,14 +416,14 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "96054bb90ecfa544",
+ "build_id": "b55cf2c479a21245",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0c9398b2932911b9acffba44b7a72a355a9f3486066b657271b5bb632b2fadee",
-  "a/portable-power-station-capacity-guide/index.html": "6a75dd9c1052775e469fe8ee3e20fc42af6459250f7eb3fff4f2f670f330fc86",
-  "a/portable-power-station-hours-calc/index.html": "2589dd995341dbef68d8774cdfdad41c8ff1343ea01e8752a687ee48e6b665d3",
-  "a/portable-power-station-safety-recall-storage/index.html": "50658828912a2bdcc5c0e0ecd922d4bb5fb45518500d7535c39937958886242c",
+  "a/portable-power-station-capacity-guide/index.html": "dfeb05559132ab4953568f2c903a854fc7d05d962826464c6c9b226d0b12e804",
+  "a/portable-power-station-hours-calc/index.html": "d01fa38885e35bd48bad2ffa05b96dcd8efa4e9ece5dd79d89e5d85c9f65137f",
+  "a/portable-power-station-safety-recall-storage/index.html": "d6585ecc8b6d29dac7db580a50d44cd57ec9eba1236b4e19497013fcb87dc28c",
   "about/index.html": "5661abfab3a349676a66f2ec344f0a19ca634bcbd0cee78cf39d1994b16a746f",
   "ad-policy/index.html": "a8917ade840246a119c106734f2c3d6ae64f0081c6e3f3b83f1cf1844501acae",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
