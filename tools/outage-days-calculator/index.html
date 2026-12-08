@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>停電が何日続くと足りなくなる？ポータブル電源の日数計算機（冬の停電・電気毛布）｜ポータブル電源 計算ノート</title><meta name="description" content="家電ごとの「1日に使う時間」から1日の電力量（Wh/日）を出し、ポータブル電源の容量で何日もつか、3日間の停電に必要な容量はいくつかを計算します。冬の電気毛布・冷蔵庫・スマホ充電の公式仕様の値を入れられます。計算はブラウザ内だけで行います。"><link rel="canonical" href="https://yanagi-uchi.github.io/power-calc/tools/outage-days-calculator/">
+<meta property="og:title" content="停電が何日続くと足りなくなる？ポータブル電源の日数計算機（冬の停電・電気毛布）｜ポータブル電源 計算ノート"><meta property="og:description" content="家電ごとの「1日に使う時間」から1日の電力量（Wh/日）を出し、ポータブル電源の容量で何日もつか、3日間の停電に必要な容量はいくつかを計算します。冬の電気毛布・冷蔵庫・スマホ充電の公式仕様の値を入れられます。計算はブラウザ内だけで行います。">
+<meta property="og:type" content="article"><meta property="og:url" content="https://yanagi-uchi.github.io/power-calc/tools/outage-days-calculator/"><meta property="og:site_name" content="ポータブル電源 計算ノート">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F1720'/%3E%3Crect x='7' y='9' width='18' height='12' rx='2' fill='%234FC3A1'/%3E%3Crect x='12' y='23' width='8' height='2' fill='%234FC3A1'/%3E%3C/svg%3E"><link rel="stylesheet" href="../../assets/style.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "停電が何日続くと足りなくなる？ポータブル電源の日数計算機（冬の停電・電気毛布）", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "description": "家電ごとの「1日に使う時間」から1日の電力量（Wh/日）を出し、ポータブル電源の容量で何日もつか、3日間の停電に必要な容量はいくつかを計算します。冬の電気毛布・冷蔵庫・スマホ充電の公式仕様の値を入れられます。計算はブラウザ内だけで行います。", "inLanguage": "ja", "url": "https://yanagi-uchi.github.io/power-calc/tools/outage-days-calculator/"}</script><meta name="google-site-verification" content="yjyZIme_S6aoeSLRbw1tAzNI245I4m8MOTmWy3yw7vY"><script>(function(){var I=false;try{var q=location.search;if(/[?&]afd_verify=off/.test(q)){localStorage.removeItem("afd_internal")}else if(/[?&]afd_verify=/.test(q)){localStorage.setItem("afd_internal","1")}I=localStorage.getItem("afd_internal")==="1"}catch(e){}if(I)return;var t=document.createElement("script");t.async=true;t.src="https://www.googletagmanager.com/gtag/js?id=G-MH8SGQ3P8M";document.head.appendChild(t);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());var p={};try{var s=new URLSearchParams(location.search).get("src");if(s){p.campaign_source=s;p.campaign_medium="social";p.campaign_name="afd_share"}}catch(e){}gtag("config","G-MH8SGQ3P8M",p)})();</script></head>
+<body><header class="site"><a class="brand" href="../../">ポータブル電源 計算ノート</a><nav><a href="../../about/">運営者情報</a><a href="../../ad-policy/">広告について</a><a href="../../changelog/">更新履歴</a></nav></header>
+<main>
+<h1>停電が何日続くと足りなくなる？ポータブル電源の日数計算機（冬の停電・電気毛布）</h1><div class="pr" role="note"><b>【PR】</b>当サイトはアフィリエイト広告による収益化を目的に運営しています。ただし現時点で、このページの商品リンクはすべてメーカー公式ページへの通常リンクで、運営者に報酬は発生しません。提携リンクに差し替えるときは、この表示とリンク横の「PR」表示を更新します。</div><div class="method"><b>このツールについて</b>：計算はお使いのブラウザの中だけで行い、入力した値はどこにも送信しません。結果は公式資料の値と式による<b>計算値</b>で、実機での測定値ではありません。</div><p>停電が何日か続く場合に、ポータブル電源の容量で何日もつかを計算します。家電ごとに「消費電力」と「1日に使う時間」を入れると、1日に使う電力量（Wh/日）を合計し、日数と、決めた日数に必要な容量を出します。</p>
+<div class="tool" id="calc">
+ <label for="cap">ポータブル電源の容量（Wh）</label>
+ <input id="cap" type="number" min="1" step="1" value="1024" inputmode="numeric">
+ <label for="coef">係数（変換ロスなどを見込む割合）</label>
+ <select id="coef"><option value="0.8" selected>0.8（Jackery・EcoFlow・Anker の公式資料の式）</option><option value="0.7">0.7（余裕を多めに見る）</option><option value="0.9">0.9</option></select>
+ <label for="days">停電が続く日数（必要な容量の計算に使う）</label>
+ <input id="days" type="number" min="0.5" step="0.5" value="3" inputmode="decimal">
+ <label for="charge">1日に充電できる電力量（Wh/日、ソーラーパネル等。なければ 0）</label>
+ <input id="charge" type="number" min="0" step="1" value="0" inputmode="numeric">
+ <label>使う家電</label>
+ <table><thead><tr><th>家電</th><th>消費電力（W）</th><th>1日に使う時間（時間）</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+ <button type="button" id="add">家電を追加</button>
+ <div>公式仕様の値を入れる：<span id="presets"></span></div>
+ <div class="out" id="out" aria-live="polite"></div>
+</div>
+
+<h2 id="formula">計算式</h2>
+<ul>
+ <li>1日の電力量（Wh/日）＝ 各家電の 消費電力（W）× 1日に使う時間（時間）の合計</li>
+ <li>もつ日数 ＝ 容量（Wh）× 係数 ÷（1日の電力量 － 1日に充電できる電力量）</li>
+ <li>必要な容量（Wh）＝（1日の電力量 × 日数 － 1日に充電できる電力量 × 日数）÷ 係数</li>
+</ul>
+<p>容量に 0.8 を掛けてから消費電力で割る式は、Jackery・EcoFlow・Anker の公式資料が使っているものです<a href="#src-jackery-runtime">[出典]</a><a href="#src-ecoflow-runtime">[出典]</a><a href="#src-anker-fridge">[出典]</a>。この計算機は、その式を「1日あたり」に置き換えています（当サイトの計算）。</p>
+
+<h2 id="assumptions">前提</h2>
+<ul>
+ <li>消費電力は、家電メーカーの仕様表の値（定格）です。電気毛布は温度調節で電気が入ったり切れたりするため、実際の消費は定格×時間より少ないことが多く、この計算は多めに見積もる側になります（当サイトの前提）。</li>
+ <li>電気しき毛布のボタンの値は、パナソニック DB-U13T<a href="#src-pana-blanket-s">[出典]</a>・DB-UC6W<a href="#src-pana-blanket-w">[出典]</a>の仕様表の消費電力です。1日に使う時間（8時間）は入力の例で、変えられます。</li>
+ <li>冷蔵庫は、年間消費電力量（kWh/年）を 8,760 時間で割った平均値を使う方法を Anker が紹介しています<a href="#src-anker-fridge">[出典]</a>。ボタンの冷蔵庫は、パナソニック NR-E412PV（300kWh/年）から計算した平均 34.2W です<a href="#src-pana-fridge">[出典]</a>。</li>
+ <li>充電できる電力量は、使う人が入れる値です。天気や季節で大きく変わるため、この計算機は推定しません。</li>
+</ul>
+
+<h2 id="limits">計算の限界</h2>
+<ul>
+ <li>結果は理論上の計算値で、実機での測定値ではありません。冬の低温・バッテリーの劣化・家電の起動時の電力で、実際の日数は短くなることがあります。</li>
+ <li>同時に使う家電の消費電力の合計がポータブル電源の定格出力を超えると、使えません。同時に使う組み合わせは<a href="../runtime-calculator/">使用時間計算機</a>で確かめてください。</li>
+</ul>
+<p>考え方は記事「<a href="../../a/portable-power-station-hours-calc/">ポータブル電源は何時間使える？容量（Wh）と消費電力から計算する方法と家電別の目安</a>」にまとめています。</p>
+<h2 id="sources">出典</h2><ol class="sources"><li id="src-jackery-runtime"><a href="https://www.jackery.jp/blogs/power-station/using-time-of-power-station" rel="noopener">Jackery Japan「ポータブル電源で家電を使える時間は？使用時間の計算方法を徹底解説」</a>（確認日 2026-12-03）</li><li id="src-ecoflow-runtime"><a href="https://www.ecoflow.com/jp/blog/portable-power-station-runtime-calculation" rel="noopener">EcoFlow Japan「ポータブル電源の持ち時間の計算方法は？」</a>（確認日 2026-12-03）</li><li id="src-anker-fridge"><a href="https://www.ankerjapan.com/blogs/magazine/power-refrigerator" rel="noopener">Anker Japan マガジン「ポータブル電源で冷蔵庫は何時間使える？」</a>（確認日 2026-12-03）</li><li id="src-ecoflow-usage"><a href="https://www.ecoflow.com/jp/blog/portable-power-usage-duration" rel="noopener">EcoFlow Japan「ポータブル電源は何時間使える？計算する方法や注意点を解説」</a>（確認日 2026-12-03）</li><li id="src-pana-blanket-s"><a href="https://panasonic.jp/danbo/products/DB-U13T/spec.html" rel="noopener">パナソニック 電気しき毛布 DB-U13T 仕様</a>（確認日 2026-12-03）</li><li id="src-pana-blanket-w"><a href="https://panasonic.jp/danbo/products/DB-UC6W/spec.html" rel="noopener">パナソニック 電気しき毛布 DB-UC6W 仕様</a>（確認日 2026-12-03）</li><li id="src-pana-fridge"><a href="https://panasonic.jp/reizo/products/NR-E412PV/spec.html" rel="noopener">パナソニック 冷蔵庫 NR-E412PV 仕様</a>（確認日 2026-12-03）</li></ol><p class="meta">公開 2026-12-08・更新 2026-12-08</p><script src="../../assets/tools/outage-days-calculator.js"></script>
+</main>
+<footer class="site"><div>ポータブル電源 計算ノート — ポータブル電源で何が何時間使えるかを、公式仕様の容量と消費電力から計算する</div>
+<div>当サイトはアフィリエイトプログラムによる収益化を目的に運営しています（<a href="../../ad-policy/">広告・PR表記について</a>）。</div>
+<div><a href="../../privacy/">プライバシー・計測について</a> / <a href="../../about/">運営者情報・お問い合わせ</a></div></footer>
+<script src="../../assets/config.js"></script><script src="../../assets/t.js"></script>
+</body></html>

@@ -57,6 +57,10 @@
      "NONE"
     ],
     [
+     "ecoflow-delta3plus-rakuten",
+     "APPROVED"
+    ],
+    [
      "ecoflow-rakuten",
      "APPROVED"
     ],
@@ -212,6 +216,10 @@
     [
      "ecoflow",
      "NONE"
+    ],
+    [
+     "ecoflow-delta3plus-rakuten",
+     "APPROVED"
     ],
     [
      "ecoflow-rakuten",
@@ -389,6 +397,10 @@
      "NONE"
     ],
     [
+     "ecoflow-delta3plus-rakuten",
+     "APPROVED"
+    ],
+    [
      "ecoflow-rakuten",
      "APPROVED"
     ],
@@ -416,31 +428,34 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "b55cf2c479a21245",
+ "build_id": "7249d524d3a046f0",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0c9398b2932911b9acffba44b7a72a355a9f3486066b657271b5bb632b2fadee",
-  "a/portable-power-station-capacity-guide/index.html": "dfeb05559132ab4953568f2c903a854fc7d05d962826464c6c9b226d0b12e804",
-  "a/portable-power-station-hours-calc/index.html": "d01fa38885e35bd48bad2ffa05b96dcd8efa4e9ece5dd79d89e5d85c9f65137f",
-  "a/portable-power-station-safety-recall-storage/index.html": "d6585ecc8b6d29dac7db580a50d44cd57ec9eba1236b4e19497013fcb87dc28c",
+  "a/portable-power-station-capacity-guide/index.html": "170d8cb9bea0ff1f6317e01b8beafc7a7024f89f47a0677c3a1684e15fbc47aa",
+  "a/portable-power-station-hours-calc/index.html": "1566b334112918cebf06d250de0ca21ed16417db2cf28ea093626b0cf46f31c1",
+  "a/portable-power-station-safety-recall-storage/index.html": "dbee9fabac6a3b2e102ccae8a35fa14330eed7d44738704de5b52585c389e8a4",
   "about/index.html": "5661abfab3a349676a66f2ec344f0a19ca634bcbd0cee78cf39d1994b16a746f",
   "ad-policy/index.html": "a8917ade840246a119c106734f2c3d6ae64f0081c6e3f3b83f1cf1844501acae",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
-  "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
+  "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
+  "assets/tools/outage-days-calculator.js": "6afc709775d7793060c9a9c03438fe6c9d6b7d778e33dad46cc6fd3318069192",
   "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
   "changelog/index.html": "ea0fe9d93867d18de074a84157d6f6b5324332245a8b1da386c918a608a5cb10",
-  "index.html": "c9c95b995cde24208a38f13aa2057df16224481d2a73c5d2be0dd3c4691ea1d4",
+  "index.html": "b0486f2ea20ed369abe3943efc07b873bd8e69a1b65d27c70d6b0c42a66ac9d0",
   "privacy/index.html": "c64cf69ea7c4877e9600827b1c8c2a1774474cab1adc6252df18af2acca26c96",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
-  "sitemap.xml": "3c65fcf05d4e2cb1cfd15bab66fb18b52b2e33f285febdd6dd5a91bb4a5fddb5",
+  "sitemap.xml": "5b7e6e7c49528edcc656be554377663ea41b192c772b0d0ab2c96fc44a7265c9",
+  "tools/outage-days-calculator/index.html": "1a2aeeaeeb19346bbc0c841458cf959c8c78953923d9a27fa624578a6178be0e",
   "tools/runtime-calculator/index.html": "245a16ba8ff7162ebb6dc3b23bf148d50093a16c3065118476f875d612003563"
  },
  "prices": null,
  "schema": "affiliate-desk-build/1",
  "site_id": "power",
  "tools": [
+  "tools/outage-days-calculator/index.html",
   "tools/runtime-calculator/index.html"
  ]
 }
