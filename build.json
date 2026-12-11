@@ -188,7 +188,7 @@
     "ecoflow-storage",
     "anker-storage",
     "nite-2024",
-    "nite-2025",
+    "fdma-liion-using",
     "nite-2026"
    ],
    "links": [],
@@ -253,7 +253,8 @@
     "anker-storage",
     "anker-fridge",
     "anker-pse",
-    "anker-smark"
+    "anker-smark",
+    "fdma-liion-using"
    ],
    "url_path": "a/portable-power-station-safety-recall-storage/"
   },
@@ -428,14 +429,14 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "7249d524d3a046f0",
+ "build_id": "e3bfd69215c4f981",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0c9398b2932911b9acffba44b7a72a355a9f3486066b657271b5bb632b2fadee",
   "a/portable-power-station-capacity-guide/index.html": "170d8cb9bea0ff1f6317e01b8beafc7a7024f89f47a0677c3a1684e15fbc47aa",
   "a/portable-power-station-hours-calc/index.html": "1566b334112918cebf06d250de0ca21ed16417db2cf28ea093626b0cf46f31c1",
-  "a/portable-power-station-safety-recall-storage/index.html": "dbee9fabac6a3b2e102ccae8a35fa14330eed7d44738704de5b52585c389e8a4",
+  "a/portable-power-station-safety-recall-storage/index.html": "977cba9d8540d2e2c65c4690bad12a48b7cb8d447e8102ceca7990b4a8acb7e6",
   "about/index.html": "5661abfab3a349676a66f2ec344f0a19ca634bcbd0cee78cf39d1994b16a746f",
   "ad-policy/index.html": "a8917ade840246a119c106734f2c3d6ae64f0081c6e3f3b83f1cf1844501acae",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -443,11 +444,11 @@
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/outage-days-calculator.js": "6afc709775d7793060c9a9c03438fe6c9d6b7d778e33dad46cc6fd3318069192",
   "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
-  "changelog/index.html": "ea0fe9d93867d18de074a84157d6f6b5324332245a8b1da386c918a608a5cb10",
-  "index.html": "b0486f2ea20ed369abe3943efc07b873bd8e69a1b65d27c70d6b0c42a66ac9d0",
+  "changelog/index.html": "7eec7d3e9d7a9df4ce64301d1cd12e5464ae9097390e7ff557fdd4937ab48439",
+  "index.html": "c45db94ca155e09758d971e67ebda0f1700561bd327022aa6df5cbdb60ca2a6c",
   "privacy/index.html": "c64cf69ea7c4877e9600827b1c8c2a1774474cab1adc6252df18af2acca26c96",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
-  "sitemap.xml": "5b7e6e7c49528edcc656be554377663ea41b192c772b0d0ab2c96fc44a7265c9",
+  "sitemap.xml": "436d58514b6392ce796ba4f21b85ab716d2ae63669a8e3876aad2bc065c3cd70",
   "tools/outage-days-calculator/index.html": "1a2aeeaeeb19346bbc0c841458cf959c8c78953923d9a27fa624578a6178be0e",
   "tools/runtime-calculator/index.html": "245a16ba8ff7162ebb6dc3b23bf148d50093a16c3065118476f875d612003563"
  },
