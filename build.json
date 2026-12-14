@@ -574,18 +574,155 @@
     "anker-capacity"
    ],
    "url_path": "a/winter-electric-blanket-hot-carpet-hours/"
+  },
+  "power-005": {
+   "cited": [
+    "jackery-boil",
+    "anker-kettle",
+    "pana-nc-kt083",
+    "pana-nc-kt083",
+    "pana-nc-kt083",
+    "pana-ne-fl1e",
+    "pana-ne-fl1e",
+    "pana-ne-fl1e",
+    "pana-ne-e22a2",
+    "pana-ne-e22a2",
+    "pana-ne-e22a2",
+    "pana-nc-kt083",
+    "jackery-boil",
+    "anker-kettle",
+    "ecoflow-delta3",
+    "jackery-rated",
+    "ecoflow-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "anker-c1000g2",
+    "anker-c1000g2",
+    "anker-c1000g2",
+    "anker-c2000g2",
+    "anker-c2000g2",
+    "anker-c2000g2",
+    "jackery-rated",
+    "anker-c1000g2",
+    "ecoflow-rated",
+    "ecoflow-rated",
+    "anker-c1000g2",
+    "ecoflow-delta3",
+    "jackery-rated",
+    "anker-c2000g2",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-rated",
+    "jackery-boil",
+    "pana-nc-kt083",
+    "jackery-boil",
+    "anker-kettle",
+    "ecoflow-delta3",
+    "anker-kettle",
+    "ecoflow-delta3",
+    "pana-ne-fl1e",
+    "nite-mag469",
+    "nite-mag469",
+    "nite-cassette-2dai",
+    "nite-mag469",
+    "jackery-rated",
+    "nite-mag469",
+    "ecoflow-rated",
+    "nite-cassette-2dai",
+    "nite-mag469",
+    "ecoflow-rated",
+    "nite-mag469",
+    "jackery-rated",
+    "jackery-rated"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "jackery-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "ecoflow-delta3plus-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow-rakuten",
+     "APPROVED"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "anker-solix-rakuten",
+     "APPROVED"
+    ]
+   ],
+   "path": "a/outage-cooking-kettle-cassette-boil-count/index.html",
+   "sources": [
+    "pana-nc-kt083",
+    "pana-ne-fl1e",
+    "pana-ne-e22a2",
+    "jackery-boil",
+    "jackery-rated",
+    "ecoflow-rated",
+    "ecoflow-delta3",
+    "anker-c1000g2",
+    "anker-c2000g2",
+    "anker-kettle",
+    "nite-mag469",
+    "nite-cassette-2dai"
+   ],
+   "url_path": "a/outage-cooking-kettle-cassette-boil-count/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "f3826c86375e8528",
+ "build_id": "3bc602ae3a3fc4f0",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0c9398b2932911b9acffba44b7a72a355a9f3486066b657271b5bb632b2fadee",
-  "a/portable-power-station-capacity-guide/index.html": "d3bf81b17295cb5afe2f0df0160c3cfa8272cbc9cbe414ac90e8c51673f7d07e",
-  "a/portable-power-station-hours-calc/index.html": "c06852da30cfb44230a772527b02bf911442cf1dd5a593231e1c4078937a5620",
-  "a/portable-power-station-safety-recall-storage/index.html": "1880f910f04366591506d116d33755f6c9bf5c26ebcd041b4b000698ddcd5f92",
-  "a/winter-electric-blanket-hot-carpet-hours/index.html": "17b1d358627b6d510e3d0090cde28d5bf3ce6de204a524fc336dd81eb16f346f",
+  "a/outage-cooking-kettle-cassette-boil-count/index.html": "905e78936c2f765cbbd3fc3015840fea2292716afb657b05fc4aaa3eae1cf38f",
+  "a/portable-power-station-capacity-guide/index.html": "1dab3faa67ce157b3a162858d565fc40fc9cbdf09c6b37d9fbc417aa880ca6d3",
+  "a/portable-power-station-hours-calc/index.html": "180d41afa830f3d4aa6858872d008840b6bc5299cd5f93ae19bb7cc586b30540",
+  "a/portable-power-station-safety-recall-storage/index.html": "3bad7ac5e0221edd130e3b1d5a488fb29f3cebe32c77b579180a6eebf9f080ca",
+  "a/winter-electric-blanket-hot-carpet-hours/index.html": "48c6a66149494e0d7bc6bd7e7fe052dfdc15f11f195c476355efa3b5d681b0ce",
   "about/index.html": "5661abfab3a349676a66f2ec344f0a19ca634bcbd0cee78cf39d1994b16a746f",
   "ad-policy/index.html": "a8917ade840246a119c106734f2c3d6ae64f0081c6e3f3b83f1cf1844501acae",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -593,11 +730,11 @@
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/outage-days-calculator.js": "6afc709775d7793060c9a9c03438fe6c9d6b7d778e33dad46cc6fd3318069192",
   "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
-  "changelog/index.html": "cd0211b8839d62f61d807a50865ed8d8da1738dfeacedc7ca986aafb551efd6c",
-  "index.html": "21048b9bcc985f975fa9aac6496d5ed0ba208b836faf1c2b04e4b5c380581077",
+  "changelog/index.html": "21c5b2d518f783d8b9b362dce1193229eb6eb7d059cc84d9bdc8232a73aacce5",
+  "index.html": "f0296bb72ea8502c4ef3412cf101188ea3aafebfbb1f2ad2ca1342b73232b45c",
   "privacy/index.html": "c64cf69ea7c4877e9600827b1c8c2a1774474cab1adc6252df18af2acca26c96",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
-  "sitemap.xml": "53a0fe49248c8300e1c71a98bae4283fd6f60eda87d42b76f0a5060113fd6e31",
+  "sitemap.xml": "3e2fb94a06528a6d2902e4ff8bbe04e3b3794b266631f0d14ae0ab2cf546b78d",
   "tools/outage-days-calculator/index.html": "1a2aeeaeeb19346bbc0c841458cf959c8c78953923d9a27fa624578a6178be0e",
   "tools/runtime-calculator/index.html": "245a16ba8ff7162ebb6dc3b23bf148d50093a16c3065118476f875d612003563"
  },
