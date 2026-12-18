@@ -710,19 +710,119 @@
     "nite-cassette-2dai"
    ],
    "url_path": "a/outage-cooking-kettle-cassette-boil-count/"
+  },
+  "power-006": {
+   "cited": [
+    "bousai-bichiku",
+    "bousai-bichiku",
+    "pana-fridge",
+    "pana-db-u13t",
+    "pana-led",
+    "anker-nano20w",
+    "pana-db-u13t",
+    "pana-fridge",
+    "pana-fridge",
+    "anker-nano20w",
+    "anker-nano20w",
+    "anker-c2000g2",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "anker-c1000g2",
+    "anker-c1000g2",
+    "anker-c1000g2",
+    "jackery-3000new",
+    "jackery-3000new",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "anker-c2000g2",
+    "anker-c2000g2",
+    "anker-c2000g2",
+    "jackery-3000new",
+    "jackery-3000new",
+    "jackery-3000new",
+    "jackery-3000new",
+    "anker-c1000g2",
+    "ecoflow-delta3",
+    "anker-c1000g2",
+    "jackery-3000new",
+    "bousai-bichiku",
+    "anker-c2000g2",
+    "jackery-3000new",
+    "ecoflow-delta3"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "jackery-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "ecoflow-delta3plus-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow-rakuten",
+     "APPROVED"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "anker-solix-rakuten",
+     "APPROVED"
+    ]
+   ],
+   "path": "a/outage-3days-family-capacity-calc/index.html",
+   "sources": [
+    "bousai-bichiku",
+    "pana-fridge",
+    "pana-db-u13t",
+    "pana-led",
+    "anker-nano20w",
+    "ecoflow-delta3",
+    "anker-c1000g2",
+    "anker-c2000g2",
+    "jackery-3000new"
+   ],
+   "url_path": "a/outage-3days-family-capacity-calc/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "ea81354d309f2870",
+ "build_id": "82a8bc4799f7b30e",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "e89d8bda9bc246b02983792e6185ba0e6bf5d71b8c0be309774aa206033d718c",
+  "a/outage-3days-family-capacity-calc/index.html": "48d1cd00491a4b84848d7f4b76ec72d4c65374cf5fe177a43af101f5614705eb",
   "a/outage-cooking-kettle-cassette-boil-count/index.html": "01eeef280a0e6708928e8597e2cc8e04d1643422ff59cb84ea34fdebea9e21ce",
-  "a/portable-power-station-capacity-guide/index.html": "b5cf7f7d5d748c8301ddbb08f341ce0d22c8641e29bbbb7e1a05ad951428d9c3",
-  "a/portable-power-station-hours-calc/index.html": "a6466dd6f0846486a4599a854e13ca205f67413cb6cfc4c60d4e5c96272257aa",
-  "a/portable-power-station-safety-recall-storage/index.html": "5375aaf00838477140b7deeb81b772ee27a56893a5f8a4798aa16a87a575806b",
-  "a/winter-electric-blanket-hot-carpet-hours/index.html": "2e5fe830fd5a902e21a5bd75f0f6d5d7e0773eecc0e0a3273ee8a7b5feb74720",
+  "a/portable-power-station-capacity-guide/index.html": "3f14b9fdf48b655a73e7e2ace99521a00394baa154e374cdd431287de75a7cee",
+  "a/portable-power-station-hours-calc/index.html": "b709d42a9e87a90a9f476c979e398e13fb8387820c8b350fa6bd9be094c8ad26",
+  "a/portable-power-station-safety-recall-storage/index.html": "0bb1cd78a4f49a497ef163405c48e7401e44498c9032dbdb3847d4430e4ff566",
+  "a/winter-electric-blanket-hot-carpet-hours/index.html": "475cab39acb374b223c25396e359181169fde2948596967ff355d1a6d28ed245",
   "about/index.html": "ec88557cc75b42b69dde474a5f4b491767228489aa63a27b16f7d473b4645e09",
   "ad-policy/index.html": "ed8f30a63375a25004c855d37d84bf746e41b58281806fe5bffaa421bf7f7853",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -730,11 +830,11 @@
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/outage-days-calculator.js": "6afc709775d7793060c9a9c03438fe6c9d6b7d778e33dad46cc6fd3318069192",
   "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
-  "changelog/index.html": "ac2fcc64e2091ecf5690776189e4b6bd66dd58a473077beed172868c536884ac",
-  "index.html": "ef4a1344b2ec4443f3ca711c77365c09e602173581186235f8e5a8ab7aea9493",
+  "changelog/index.html": "fc5b5d278a1732a667fc8446ad9c1b1b308a60cb0f304748782128661270dd50",
+  "index.html": "a7e00f9929edf9acb861a4e3e3dc57e0c3c544f0f4d7185145673b3d5e1ecb8b",
   "privacy/index.html": "57b0bfe40b6795642882c5e19919f9df5e4e906d76fe9ce32a9ba47dd1b5230f",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
-  "sitemap.xml": "3e2fb94a06528a6d2902e4ff8bbe04e3b3794b266631f0d14ae0ab2cf546b78d",
+  "sitemap.xml": "19314394cda8ee2d6b083b934221493a26267d8fa919259ad6f158624754c026",
   "tools/outage-days-calculator/index.html": "ea3cab76ed079c8e3db5e2b95f5c0453fde76042ec5e446c6eba8d44fa8ceb12",
   "tools/runtime-calculator/index.html": "20b4c098e31f13bb23682e2ca9cddf6e974f9cb8d8ef5ce6e414bfb55a047fa2"
  },
