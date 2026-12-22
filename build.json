@@ -1080,10 +1080,105 @@
     "jackery-weight"
    ],
    "url_path": "a/portable-power-station-osusume-weight-charge-cycle/"
+  },
+  "power-009": {
+   "cited": [
+    "jackery-runtime",
+    "anker-fridge",
+    "anker-fan",
+    "ecoflow-usage",
+    "jackery-runtime",
+    "ecoflow-delta3",
+    "anker-s2000",
+    "jackery-runtime",
+    "jackery-runtime",
+    "ecoflow-delta3",
+    "ecoflow-delta3",
+    "anker-s2000",
+    "ecoflow-delta3",
+    "anker-s2000",
+    "anker-s2000",
+    "anker-fan",
+    "jackery-runtime",
+    "ecoflow-delta3",
+    "anker-s2000",
+    "jackery-runtime",
+    "pana-fan",
+    "ecoflow-usage",
+    "pana-fridge",
+    "anker-fridge",
+    "pana-blanket",
+    "pana-blanket",
+    "pana-blanket",
+    "anker-s2000",
+    "jackery-phone",
+    "jackery-runtime",
+    "jackery-phone",
+    "jackery-usb",
+    "jackery-usb"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "jackery",
+     "APPROVED"
+    ],
+    [
+     "jackery-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow",
+     "NONE"
+    ],
+    [
+     "ecoflow-delta3plus-rakuten",
+     "APPROVED"
+    ],
+    [
+     "ecoflow-rakuten",
+     "APPROVED"
+    ],
+    [
+     "anker-solix",
+     "NONE"
+    ],
+    [
+     "anker-solix-rakuten",
+     "APPROVED"
+    ]
+   ],
+   "path": "a/portable-power-station-published-runtime-check/index.html",
+   "sources": [
+    "jackery-runtime",
+    "ecoflow-delta3",
+    "anker-s2000",
+    "anker-fan",
+    "anker-fridge",
+    "ecoflow-usage",
+    "jackery-phone",
+    "jackery-usb",
+    "pana-blanket",
+    "pana-fan",
+    "pana-fridge"
+   ],
+   "url_path": "a/portable-power-station-published-runtime-check/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "373b2602453632bc",
+ "build_id": "ac6c6e0d68a2cb79",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1091,11 +1186,12 @@
   "a/outage-3days-family-capacity-calc/index.html": "48d1cd00491a4b84848d7f4b76ec72d4c65374cf5fe177a43af101f5614705eb",
   "a/outage-cooking-kettle-cassette-boil-count/index.html": "5d073e093c8709540249cd25a6c958928d4e86f4b572fdfe527250eb06c82cda",
   "a/portable-power-station-capacity-guide/index.html": "3f14b9fdf48b655a73e7e2ace99521a00394baa154e374cdd431287de75a7cee",
-  "a/portable-power-station-hours-calc/index.html": "183b614673dbd433da34a69f0c2aaa5ebc8e158a367a890f17e7440305933270",
+  "a/portable-power-station-hours-calc/index.html": "d4b445c0f74690b0410e33d44c8fb631741ff8605b62ab3f5819990cc8d6bac3",
   "a/portable-power-station-osusume-weight-charge-cycle/index.html": "ee58f5282c934e7bcfbeb82d9f448c135054103db6d3f3bc9da7250c5ae34f0e",
+  "a/portable-power-station-published-runtime-check/index.html": "a3f0a6fcc01c48dfcc86225db0272a676f158aa48fe198d8489c036eb6262d15",
   "a/portable-power-station-safety-recall-storage/index.html": "0bb1cd78a4f49a497ef163405c48e7401e44498c9032dbdb3847d4430e4ff566",
-  "a/solar-panel-charge-time-calc/index.html": "c8e7ec82322592fc79944fbd2b78ecf1fcbcbc7401c41fdea995f89ace090da1",
-  "a/winter-electric-blanket-hot-carpet-hours/index.html": "3e2ee9178c72e7fad0383e666201df2dd940377a168222358149ecdde65a73e7",
+  "a/solar-panel-charge-time-calc/index.html": "ae8d4c4bc201383c4dd81b49d2bee04b00c3e8de029f21844fb2397d2a306e5d",
+  "a/winter-electric-blanket-hot-carpet-hours/index.html": "ff33c08c0b30ee99ac231f7d52d93fdf2d20f20dd3f0f4f598ea2795d11e196c",
   "about/index.html": "ec88557cc75b42b69dde474a5f4b491767228489aa63a27b16f7d473b4645e09",
   "ad-policy/index.html": "ed8f30a63375a25004c855d37d84bf746e41b58281806fe5bffaa421bf7f7853",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -1103,11 +1199,11 @@
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/outage-days-calculator.js": "6afc709775d7793060c9a9c03438fe6c9d6b7d778e33dad46cc6fd3318069192",
   "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
-  "changelog/index.html": "bf88b8134792ed2f34ca71648499dbca228e5fce5db4de0a400273be87d6d770",
-  "index.html": "c3db16c67878eaf2f8a6eb8ab81d2619b086df59bbd038ecb7ed683ba0986016",
+  "changelog/index.html": "a00c915cc3dc83371d4dfd718419aad45d8b8f923d0eb7223942e85697ae2341",
+  "index.html": "e4f238146eb42fa13316aa54fa9af839cf827457b3376200d122850f15627069",
   "privacy/index.html": "57b0bfe40b6795642882c5e19919f9df5e4e906d76fe9ce32a9ba47dd1b5230f",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
-  "sitemap.xml": "a99f654a786679e2e19761bb731943760033681294031aa64c2d095e3642d1e6",
+  "sitemap.xml": "d2bbc512f131843961281034bde1e29b6736d978874c912f25ca28aa339a7f11",
   "tools/outage-days-calculator/index.html": "ea3cab76ed079c8e3db5e2b95f5c0453fde76042ec5e446c6eba8d44fa8ceb12",
   "tools/runtime-calculator/index.html": "20b4c098e31f13bb23682e2ca9cddf6e974f9cb8d8ef5ce6e414bfb55a047fa2"
  },
