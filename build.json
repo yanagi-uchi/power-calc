@@ -1271,7 +1271,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "37bc611ad7cbfe24",
+ "build_id": "f7d685418834693a",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1289,8 +1289,8 @@
   "about/index.html": "ec88557cc75b42b69dde474a5f4b491767228489aa63a27b16f7d473b4645e09",
   "ad-policy/index.html": "ed8f30a63375a25004c855d37d84bf746e41b58281806fe5bffaa421bf7f7853",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
-  "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
+  "assets/style.css": "5780582962b49e16a0469245acb255eb483b0a8e2e2a4e87dff90c3c5373135b",
+  "assets/t.js": "44129bf950c13b764e6a06b8af228e9916c7dbf59b4f7bf95144af752b2002b6",
   "assets/tools/outage-days-calculator.js": "6afc709775d7793060c9a9c03438fe6c9d6b7d778e33dad46cc6fd3318069192",
   "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
   "changelog/index.html": "aa1f42b528453d9d927444838c1236b16868efa73a3aab9b5e5ff118fe05c3ad",
@@ -1298,8 +1298,8 @@
   "privacy/index.html": "57b0bfe40b6795642882c5e19919f9df5e4e906d76fe9ce32a9ba47dd1b5230f",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
   "sitemap.xml": "44d368e6c9667dab7fc127e74256e5a0467c221669ff8f0aa2a8c76375c0715d",
-  "tools/outage-days-calculator/index.html": "ea3cab76ed079c8e3db5e2b95f5c0453fde76042ec5e446c6eba8d44fa8ceb12",
-  "tools/runtime-calculator/index.html": "20b4c098e31f13bb23682e2ca9cddf6e974f9cb8d8ef5ce6e414bfb55a047fa2"
+  "tools/outage-days-calculator/index.html": "76e84c9d6399d9dd7fe38afd2d804d3a0dc1496cd005a0d397548f6e5f2cfcb8",
+  "tools/runtime-calculator/index.html": "962abafab29adbc1ad9209d15668f870d4b8ff4da13e6a45c282f5bf5eef0535"
  },
  "prices": null,
  "schema": "affiliate-desk-build/1",
