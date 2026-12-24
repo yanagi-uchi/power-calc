@@ -1268,14 +1268,51 @@
     "pana-fridge"
    ],
    "url_path": "a/portable-power-station-watt-limit-by-hours/"
+  },
+  "power-m36-01": {
+   "cited": [
+    "anker",
+    "eco",
+    "jack",
+    "anker",
+    "ankerman",
+    "eco",
+    "jack",
+    "jack",
+    "eco",
+    "eco",
+    "anker",
+    "prevanker",
+    "jack",
+    "prevjack",
+    "eco"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "ecoflow-delta3plus-rakuten",
+     "APPROVED"
+    ]
+   ],
+   "path": "a/1000wh-portable-power-station-spec-runtime-compare/index.html",
+   "sources": [
+    "anker",
+    "ankerman",
+    "eco",
+    "jack",
+    "prevanker",
+    "prevjack"
+   ],
+   "url_path": "a/1000wh-portable-power-station-spec-runtime-compare/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "f7d685418834693a",
+ "build_id": "14699669ef85aad6",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "e89d8bda9bc246b02983792e6185ba0e6bf5d71b8c0be309774aa206033d718c",
+  "a/1000wh-portable-power-station-spec-runtime-compare/index.html": "dc2bb1975e7b24159bdd9d205ed1cfec87756b3dda2bde3aae638729d64d671c",
   "a/outage-3days-family-capacity-calc/index.html": "48d1cd00491a4b84848d7f4b76ec72d4c65374cf5fe177a43af101f5614705eb",
   "a/outage-cooking-kettle-cassette-boil-count/index.html": "b170098eedf4bb64e871bd1f6dc7815440530ab07fb36d8513d2b54a2241c38b",
   "a/portable-power-station-capacity-guide/index.html": "25d137cf0d1b64c4d3a8ee3cf736b151a729ceb9780de73c5391cdae4cd49690",
@@ -1289,15 +1326,15 @@
   "about/index.html": "ec88557cc75b42b69dde474a5f4b491767228489aa63a27b16f7d473b4645e09",
   "ad-policy/index.html": "ed8f30a63375a25004c855d37d84bf746e41b58281806fe5bffaa421bf7f7853",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/style.css": "5780582962b49e16a0469245acb255eb483b0a8e2e2a4e87dff90c3c5373135b",
-  "assets/t.js": "44129bf950c13b764e6a06b8af228e9916c7dbf59b4f7bf95144af752b2002b6",
-  "assets/tools/outage-days-calculator.js": "6afc709775d7793060c9a9c03438fe6c9d6b7d778e33dad46cc6fd3318069192",
-  "assets/tools/runtime-calculator.js": "cfe77c2146478706bb46b09eccf7f71c1aa49e5b081b51dbd7b319962a04d1e4",
-  "changelog/index.html": "aa1f42b528453d9d927444838c1236b16868efa73a3aab9b5e5ff118fe05c3ad",
-  "index.html": "75b89ba381901d97ccf2380ed39d3a5e1b3384987f4181b06bc9174675aefb76",
+  "assets/style.css": "45f0a24744fe087ccee0333f2a08b584b70ab6ad3d41b4c449f21020a81e4b69",
+  "assets/t.js": "bbb9b3dc1ad91f5e94719cbbaad4611cd262d2873c26f0f8d92309b2689b3f23",
+  "assets/tools/outage-days-calculator.js": "c12fde1d82bbab1db598fff0e2a9c48cd3a7e10e333b377e8dc3220bc42021da",
+  "assets/tools/runtime-calculator.js": "c1ca10281809c719d2d9c362a9df05fe559b8074d4b1cb19f560c69b07107ccd",
+  "changelog/index.html": "195ecacec4029c4595c6a50a259eb45212dbb5ba672d9a6b09b49e53af90bc42",
+  "index.html": "4d994cce051c8372a794b96547efa9a2a18076ff874812acd5ca9984292774a5",
   "privacy/index.html": "57b0bfe40b6795642882c5e19919f9df5e4e906d76fe9ce32a9ba47dd1b5230f",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
-  "sitemap.xml": "44d368e6c9667dab7fc127e74256e5a0467c221669ff8f0aa2a8c76375c0715d",
+  "sitemap.xml": "1371f8c67f792b43b3ebc8551736b7e3a1ca3127dc5f7276b2b76155fe6bda09",
   "tools/outage-days-calculator/index.html": "76e84c9d6399d9dd7fe38afd2d804d3a0dc1496cd005a0d397548f6e5f2cfcb8",
   "tools/runtime-calculator/index.html": "962abafab29adbc1ad9209d15668f870d4b8ff4da13e6a45c282f5bf5eef0535"
  },

@@ -31,14 +31,14 @@
       var ins = tr.querySelectorAll("input"); var w = parseFloat(ins[1].value), n = parseInt(ins[2].value, 10);
       if (isFinite(w) && w > 0 && n > 0) { total += w * n; any = true; }
     });
-    if (!(cap > 0)) { out.textContent = "容量（Wh）を入れてください。"; return; }
-    if (!any) { out.textContent = "家電の消費電力（W）を1つ以上入れてください。"; return; }
+    if (!(cap > 0)) { out.setAttribute("data-valid", "0"); out.textContent = "容量（Wh）を入れてください。"; return; }
+    if (!any) { out.setAttribute("data-valid", "0"); out.textContent = "家電の消費電力（W）を1つ以上入れてください。"; return; }
     var usable = cap * k, hours = usable / total;
     var html = "消費電力の合計：<b>" + r1(total) + " W</b><br>使える電力量：" + r1(usable) + " Wh（" + cap + " Wh × " + k + "、計算値）<br>" +
       "使用時間の目安：<b>" + r1(hours) + " 時間</b>（計算値）";
     if (want > 0) { html += "<br>" + want + " 時間使うのに必要な容量：<b>" + Math.ceil(total * want / k) + " Wh</b> 以上（計算値）"; }
     if (rated > 0 && total > rated) { html += '<br><span class="warn">消費電力の合計が定格出力（' + rated + " W）を超えています。同時には使えません。</span>"; }
-    out.innerHTML = html;
+    out.setAttribute("data-valid", "1"); out.innerHTML = html;
   }
   var p = document.getElementById("presets");
   PRESETS.forEach(function (x) {

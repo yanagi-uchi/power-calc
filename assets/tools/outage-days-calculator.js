@@ -32,8 +32,8 @@
       if (h > 24) { over = true; }
       if (isFinite(w) && w > 0 && isFinite(h) && h > 0) { daily += w * Math.min(h, 24); any = true; }
     });
-    if (!(cap > 0)) { out.textContent = "容量（Wh）を入れてください。"; return; }
-    if (!any) { out.textContent = "家電の消費電力（W）と1日に使う時間を1つ以上入れてください。"; return; }
+    if (!(cap > 0)) { out.setAttribute("data-valid", "0"); out.textContent = "容量（Wh）を入れてください。"; return; }
+    if (!any) { out.setAttribute("data-valid", "0"); out.textContent = "家電の消費電力（W）と1日に使う時間を1つ以上入れてください。"; return; }
     var usable = cap * k, net = daily - charge;
     var html = "1日の電力量：<b>" + r1(daily) + " Wh/日</b>（計算値）<br>使える電力量：" + r1(usable) + " Wh（" + cap + " Wh × " + k + "）";
     if (charge > 0) { html += "<br>充電を差し引いた1日の不足分：" + r1(net) + " Wh/日"; }
@@ -44,7 +44,7 @@
       if (days > 0) { html += "<br>" + days + " 日もたせるのに必要な容量：<b>" + Math.ceil(net * days / k) + " Wh</b> 以上（計算値）"; }
     }
     if (over) { html += '<br><span class="warn">1日に使う時間は 24 時間までとして計算しています。</span>'; }
-    out.innerHTML = html;
+    out.setAttribute("data-valid", "1"); out.innerHTML = html;
   }
   var p = document.getElementById("presets");
   PRESETS.forEach(function (x) {
