@@ -1046,6 +1046,10 @@
      "APPROVED"
     ],
     [
+     "jackery-1000newv3-rakuten",
+     "APPROVED"
+    ],
+    [
      "jackery-rakuten",
      "APPROVED"
     ],
@@ -1282,6 +1286,8 @@
     "eco",
     "eco",
     "anker",
+    "ankerman",
+    "anker",
     "prevanker",
     "jack",
     "prevjack",
@@ -1289,6 +1295,10 @@
    ],
    "links": [],
    "offers": [
+    [
+     "jackery-1000newv3-rakuten",
+     "APPROVED"
+    ],
     [
      "ecoflow-delta3plus-rakuten",
      "APPROVED"
@@ -1307,30 +1317,30 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/power-calc",
- "build_id": "14699669ef85aad6",
+ "build_id": "a5cf6ca3240984fe",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "e89d8bda9bc246b02983792e6185ba0e6bf5d71b8c0be309774aa206033d718c",
-  "a/1000wh-portable-power-station-spec-runtime-compare/index.html": "dc2bb1975e7b24159bdd9d205ed1cfec87756b3dda2bde3aae638729d64d671c",
-  "a/outage-3days-family-capacity-calc/index.html": "48d1cd00491a4b84848d7f4b76ec72d4c65374cf5fe177a43af101f5614705eb",
-  "a/outage-cooking-kettle-cassette-boil-count/index.html": "b170098eedf4bb64e871bd1f6dc7815440530ab07fb36d8513d2b54a2241c38b",
-  "a/portable-power-station-capacity-guide/index.html": "25d137cf0d1b64c4d3a8ee3cf736b151a729ceb9780de73c5391cdae4cd49690",
-  "a/portable-power-station-hours-calc/index.html": "ec588913956de542ce6e4938673722a9534336200188458b462fe6c8749e08f4",
-  "a/portable-power-station-osusume-weight-charge-cycle/index.html": "ee58f5282c934e7bcfbeb82d9f448c135054103db6d3f3bc9da7250c5ae34f0e",
-  "a/portable-power-station-published-runtime-check/index.html": "90e703666a4a8ef3515946a8a93a45f6877c8beb64415bf39551ddfc2796b875",
-  "a/portable-power-station-safety-recall-storage/index.html": "0bb1cd78a4f49a497ef163405c48e7401e44498c9032dbdb3847d4430e4ff566",
-  "a/portable-power-station-watt-limit-by-hours/index.html": "da3f331e24852dc0035c91edf1ef700daff19c58a660f2de8990d8d02bb35406",
-  "a/solar-panel-charge-time-calc/index.html": "e0f8f0f155cfb48d1b4726d2ce65b33b34c83aea8c98076f98cbfb97d56fcd0b",
-  "a/winter-electric-blanket-hot-carpet-hours/index.html": "15a8e976b60d9729812ce29487bcb200ee6465ab083994d5b786bb4c33524a8e",
+  "a/1000wh-portable-power-station-spec-runtime-compare/index.html": "9b15a7804927433c98a0f76cdbc4c180b050e9b4bbbe6dea048579b83d59f2b2",
+  "a/outage-3days-family-capacity-calc/index.html": "99aaceb62fd4fd612822340719db3003e63fae084f9638c837e08390c401e3b1",
+  "a/outage-cooking-kettle-cassette-boil-count/index.html": "0a97a5c74a5aca048b256d79f0660ef06dc26d8ce0d4403f00cb98e6293c8b35",
+  "a/portable-power-station-capacity-guide/index.html": "4ac72e1632a4d1b263e56056454159dcc270262a1cd18d4f7c1aad40adea6854",
+  "a/portable-power-station-hours-calc/index.html": "9e19bbf821bbb55bd485fc201519db494e5f6abff5bb7c2fbbf9866f613dd026",
+  "a/portable-power-station-osusume-weight-charge-cycle/index.html": "d233e7eef818e66b56d7c5d3b4a9ba14a52bda159bfae4b0e845e82a3167af6d",
+  "a/portable-power-station-published-runtime-check/index.html": "f711f45723d47601a0e0b4d72b73fd8e0ff1ab354908565049fb1f89a4922dda",
+  "a/portable-power-station-safety-recall-storage/index.html": "639d74a926a693ce9d8c6241e2062fc829da81455cd16be87f480526839184ec",
+  "a/portable-power-station-watt-limit-by-hours/index.html": "57888d35e5d7ca478da21e0634a4a2aaa19ef00e36513634e9662ec33da3624d",
+  "a/solar-panel-charge-time-calc/index.html": "a71197fdd3856d9c49bd7f20e18cd615f9d5315348f2c07c4a8726ad38c53716",
+  "a/winter-electric-blanket-hot-carpet-hours/index.html": "5747433bf920cf9b97ca5e4f3b28cffe220400c90d7463abf1e6e48705de4e2a",
   "about/index.html": "ec88557cc75b42b69dde474a5f4b491767228489aa63a27b16f7d473b4645e09",
-  "ad-policy/index.html": "ed8f30a63375a25004c855d37d84bf746e41b58281806fe5bffaa421bf7f7853",
+  "ad-policy/index.html": "afdbd3d7f9dd312456dcba4bf0cc627465093af76dc250215ede084a1c8f4b52",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "45f0a24744fe087ccee0333f2a08b584b70ab6ad3d41b4c449f21020a81e4b69",
-  "assets/t.js": "bbb9b3dc1ad91f5e94719cbbaad4611cd262d2873c26f0f8d92309b2689b3f23",
+  "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/outage-days-calculator.js": "c12fde1d82bbab1db598fff0e2a9c48cd3a7e10e333b377e8dc3220bc42021da",
   "assets/tools/runtime-calculator.js": "c1ca10281809c719d2d9c362a9df05fe559b8074d4b1cb19f560c69b07107ccd",
-  "changelog/index.html": "195ecacec4029c4595c6a50a259eb45212dbb5ba672d9a6b09b49e53af90bc42",
+  "changelog/index.html": "fce61841a3c2d6b4acafc2e1ce8a4e7bcac26fdbfa5c3a1747840a5fbadda156",
   "index.html": "4d994cce051c8372a794b96547efa9a2a18076ff874812acd5ca9984292774a5",
   "privacy/index.html": "57b0bfe40b6795642882c5e19919f9df5e4e906d76fe9ce32a9ba47dd1b5230f",
   "robots.txt": "8cf5bb0b6dfd330eec6087fa64ce52fe4d94555d0fc4afc9c2687cb1511cb583",
